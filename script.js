@@ -7,7 +7,7 @@
 // ============================================
 // 1. THREE.JS - 3D INTERACTIVE BACKGROUND
 // ============================================
-(function initHeroScene() {"
+(function initHeroScene() {
   const canvas = document.getElementById('heroCanvas');
   if (!canvas) return;
 
@@ -81,9 +81,9 @@
 
     const dialGroup = new THREE.Group();
     const dials = [];
-    const colors = [0x22c55e, 0x64748b, 0x1e293b];
+    const customColors = [0x22c55e, 0x64748b, 0x1e293b];
     for (let i = 0; i < 6; i++) {
-      const dial = createDial(colors[i % colors.length]);
+      const dial = createDial(customColors[i % customColors.length]);
       dial.position.set((Math.random() - 0.5) * 22, (Math.random() - 0.5) * 14, (Math.random() - 0.5) * 14 - 5);
       dialGroup.add(dial);
       dials.push({
